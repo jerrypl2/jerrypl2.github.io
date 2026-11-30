@@ -4,7 +4,7 @@ from html import escape as esc
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT
 ACADEMY = 'https://personal-university-first-light.hejun-alvin.chatgpt.site'
-OPENPENSION = 'https://openpension-private-test.hejun-alvin.chatgpt.site'
+OPENPENSION = 'https://openpensionlab.org/'
 
 CONTENT = {
  'en': {
