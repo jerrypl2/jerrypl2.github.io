@@ -1,13 +1,15 @@
 # 何骏 / Jun He 的个人主页
 
-这是可以直接发布到 GitHub Pages 的静态网站。文件包包含完整的中英文网页、四个项目介绍、样式和可选的内容生成脚本。
+这是可以直接发布到 GitHub Pages 的静态网站。文件包包含完整的中英文网页、五个项目介绍、样式和可选的内容生成脚本。
 
 ## 本版内容
 
 - 英文开场白：Explore the unknown that was once beyond our reach.
 - 中文开场白：探索过去无法触及的未知
 - 中文姓名：何骏；英文姓名：Jun He
-- 项目：Aethervale Academy、OpenPension、AI-native RAN、机器人学习实验
+- 项目：世演Actomund、Aethervale Academy、OpenPension、AI-native RAN、机器人学习实验
+- 关注方向：智能与学习、现实世界建模、制度与长期协作、AI 原生无线网络、具身智能
+- 世演Actomund 官网：<https://actomund.com/>；介绍页：`projects/actomund.html` 与 `zh/projects/actomund.html`
 - 英文入口：`index.html`
 - 中文入口：`zh/index.html`
 
@@ -68,7 +70,7 @@
 
 使用这条免费发布路径时，仓库中的文件和 GitHub Pages 网站都会公开。当前包只包含个人主页内容与生成脚本，不包含原托管平台的部署配置、Git 历史、访问凭据或项目后台。
 
-主页上的 Aethervale Academy 和 OpenPension 链接指向原有的访问受限站点。公开个人主页不会改变目标站点的权限。普通访客仍可能需要登录并获得授权。OpenPension 链接是使用测试资产的测试演示，其后台可能需要单独启动。
+世演Actomund 的公开项目网站为 <https://actomund.com/>，OpenPension 的项目网站为 <https://openpensionlab.org/>。个人主页提供项目介绍与入口，各项目的账户、访问权限与运行状态由各自站点管理。OpenPension 使用测试资产进行演示。世演Actomund 的介绍区分当前研究索引与关系图、后续历史回放和仿真目标。
 
 ## 后续更新
 
@@ -84,7 +86,7 @@
 python3 scripts/render_site.py
 ```
 
-它会重新生成根目录和子目录中的 10 个 HTML 页面。把更新后的文件上传或通过 Git 提交即可。生成脚本不是网站运行的必要条件；重新运行会覆盖直接对 HTML 所做的修改。
+它会重新生成根目录和子目录中的 12 个 HTML 页面。把更新后的文件上传或通过 Git 提交即可。生成脚本不是网站运行的必要条件；重新运行会覆盖直接对 HTML 所做的修改。
 
 ## 常见问题
 
