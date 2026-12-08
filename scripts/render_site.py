@@ -5,29 +5,33 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT
 ACADEMY = 'https://personal-university-first-light.hejun-alvin.chatgpt.site'
 OPENPENSION = 'https://openpensionlab.org/'
+ACTOMUND = 'https://actomund.com/'
 
 CONTENT = {
  'en': {
   'lang':'en', 'name':'Jun He', 'opening':'Explore the <em>unknown</em> that was once beyond our reach.', 'caption':'A personal notebook', 'nav':['About','Interests','Projects','Writing','Contact'],
-  'skip':'Skip to content', 'hero_label':'Notes on intelligence, learning & possibility',
-  'subtitle':'Exploring intelligence, learning, and what we can build together.', 'explore':'Explore the projects',
+  'skip':'Skip to content', 'hero_label':'Notes on intelligence, learning & the world',
+  'subtitle':'Exploring how we learn, how the world works, and what we can build together.', 'explore':'Explore the projects',
   'about_kicker':'01 / ABOUT', 'about_title':'A little about me',
   'about':[
-   'My background is in wireless communications and product management. I am now exploring how intelligent systems learn, adapt, and work with people over time.',
-   'My interests connect AI-native radio networks, personal learning systems, and robotics. Through Aethervale Academy and hands-on experiments, I am working toward a better understanding of how ideas become useful systems—and how building those systems can change the way we learn and think.'
+   'My background is in wireless communications and product management. I explore how intelligent systems learn, work with people, and help us understand complex real-world systems.',
+   'My projects connect personal learning through Aethervale Academy, pension rules through OpenPension, and the study of real-world actors through Actomund, alongside AI-native radio networks and robotics. Across these directions, I want to make assumptions explicit, test ideas against evidence, and build tools that support more informed, independent choices.'
   ],
-  'trail':['Wireless communications','Intelligent systems','Learning by building'],
+  'trail':['Intelligent systems','World modeling','Learning by building'],
   'interests_kicker':'02 / INTERESTS', 'interests_title':'Questions that<br>keep me curious',
   'interests':[
    ('Human–AI co-development','How people and AI systems can understand one another, adapt together, and learn through sustained interaction.'),
    ('Learning from experience','How intelligent systems can turn experience into knowledge, better decisions, and new capabilities.'),
+   ('Modeling the real world','How actors, resources, and institutions shape events, and how evidence can help us test explanations and explore possible outcomes.'),
+   ('Rules and long-term cooperation','How rules shape individual choices, risk sharing, and cooperation over time—and how those rules can be made understandable and verifiable.'),
    ('AI-native radio networks','How learning-based methods can improve radio resource management while remaining measurable, reliable, and practical.'),
    ('Embodied intelligence','How perception, action, and feedback come together when an intelligent system interacts with the physical world.')
   ],
   'projects_kicker':'03 / PROJECTS', 'projects_title':'Ideas in practice', 'project_note':'Work in progress, with room to learn.',
   'read_project':'About this project', 'visit_academy':'Open academy', 'access':'Invitation access',
   'visit_openpension':'Open test demo', 'openpension_access':'Test assets · invitation access',
-  'writing_kicker':'04 / WRITING', 'writing_title':'Working notes', 'writing_intro':'Three starting questions. Open a note to read the thinking behind it.',
+  'visit_actomund':'Explore Actomund',
+  'writing_kicker':'04 / WRITING', 'writing_title':'Working notes', 'writing_intro':'Questions behind the projects. Open a note to explore the thinking.',
   'notes':[
    ('What should an AI learning companion learn about us?',[
     'A useful learning companion might begin with what a person knows. But a longer relationship raises more interesting questions: what do they care about, how do their goals change, and when should the system revise its understanding of them?',
@@ -40,34 +44,41 @@ CONTENT = {
    ('Learning robotics, one reproducible task at a time',[
     'A small control task is a useful place to begin: issue a command, observe what happens, and repeat it. My ROS 2 and Gazebo experiments are an opportunity to understand that loop before adding more complexity.',
     'The next direction is manipulation and imitation learning. I want each step to leave a clear record of the setup, action, observation, and result. The aim is to build understanding that can travel from one experiment to the next.'
-   ],'Which part of a successful simulation remains reliable when the robot, environment, or observations change?')
+   ],'Which part of a successful simulation remains reliable when the robot, environment, or observations change?'),
+   ('What makes a world model worth trusting?',[
+    'Understanding a real-world actor means asking what it wants, what it can know, and how resources, institutions, and other actors constrain its choices. A useful model should make its evidence, assumptions, and inferences easy to distinguish.',
+    'With Actomund, I want to begin with specific actors and real events, then work toward historical replay and scenario exploration. The next step is to test whether a model can explain an event using only the information available at the time, and make clear what would change its conclusions.'
+   ],'What evidence would make me revise a model before relying on it to explore what might happen next?')
   ],
   'question_label':'A question to test', 'contact_kicker':'05 / CONTACT', 'contact_title':'Keep in touch',
-  'contact':'I’m interested in conversations about learning systems, AI-native networks, and how people and AI can grow together.',
+  'contact':'I’m interested in conversations about learning, world modeling, institutional design, and how people and AI can make better-informed choices together.',
   'contact_pending':'Public contact details will be added here.', 'footer':'Stay curious. Keep building.', 'top':'Back to top',
   'back':'Back to projects', 'next_label':'The next question', 'back_home':'Return to the homepage'
  },
  'zh': {
   'lang':'zh-CN', 'name':'何骏', 'opening':'探索过去无法触及的<em>未知</em>', 'caption':'一份持续生长的个人笔记', 'nav':['关于','兴趣','项目','笔记','联系'],
-  'skip':'跳到正文', 'hero_label':'关于智能、学习与可能性的笔记',
-  'subtitle':'探索智能、学习，以及我们能够共同创造的可能。', 'explore':'看看正在做的项目',
+  'skip':'跳到正文', 'hero_label':'关于智能、学习与现实世界的笔记',
+  'subtitle':'探索我们如何学习、世界如何运行，以及我们能够共同创造的可能。', 'explore':'看看正在做的项目',
   'about_kicker':'01 / 关于', 'about_title':'关于我',
   'about':[
-   '我的背景是无线通信与产品管理。目前，我关注智能系统如何学习、适应，以及如何与人建立长期协作关系。',
-   '我的探索连接着 AI 原生无线网络、个人学习系统和机器人。通过 Aethervale Academy 和动手实验，我希望理解：如何把想法变成有用的系统，以及构建这些系统的过程，又如何改变我们的学习和思考。'
+   '我的背景是无线通信与产品管理。我关注智能系统如何学习、如何与人协作，以及如何帮助我们理解现实世界中的复杂系统。',
+   '我通过 Aethervale Academy 探索个人学习，通过 OpenPension 研究养老金规则，通过世演Actomund 研究现实行动者，同时推进 AI 原生无线网络与机器人实验。这些方向共同关注：明确假设、用证据检验想法，并构建帮助人形成更充分、更独立判断的工具。'
   ],
-  'trail':['无线通信','智能系统','在构建中学习'],
+  'trail':['智能系统','现实世界建模','在构建中学习'],
   'interests_kicker':'02 / 兴趣', 'interests_title':'让我保持好奇的问题',
   'interests':[
    ('人与 AI 的共同发展','人与 AI 如何理解彼此、共同适应，并通过持续交互不断学习。'),
    ('从经验中学习','智能系统如何将经验转化为知识、更好的决策和新的能力。'),
+   ('现实世界建模','行动者、资源与制度如何共同塑造事件，以及如何用证据检验解释、探索不同条件下的可能结果。'),
+   ('制度与长期协作','规则如何影响个人选择、风险分担与长期合作，以及如何让这些规则可理解、可验证。'),
    ('AI 原生无线网络','如何用学习方法改进无线资源管理，并使效果可测量、系统可靠、方案可落地。'),
    ('具身智能','智能系统与物理世界交互时，感知、行动和反馈如何共同发挥作用。')
   ],
   'projects_kicker':'03 / 项目', 'projects_title':'把想法付诸实践', 'project_note':'持续探索，也为新的理解留出空间。',
   'read_project':'了解这个项目', 'visit_academy':'打开学院', 'access':'需获得访问授权',
   'visit_openpension':'打开测试演示', 'openpension_access':'仅测试资产 · 需获得访问授权',
-  'writing_kicker':'04 / 笔记', 'writing_title':'探索中的笔记', 'writing_intro':'从三个问题开始。展开笔记，看看问题背后的思考。',
+  'visit_actomund':'访问世演Actomund',
+  'writing_kicker':'04 / 笔记', 'writing_title':'探索中的笔记', 'writing_intro':'从项目背后的问题出发。展开笔记，看看这些探索如何相互连接。',
   'notes':[
    ('AI 学习伙伴应该了解我们的什么？',[
     '一个有用的学习伙伴，也许会先了解一个人掌握了哪些知识。但长期关系会带来更有意思的问题：这个人在乎什么？目标如何变化？系统又应该在什么时候修正自己对他的理解？',
@@ -80,16 +91,52 @@ CONTENT = {
    ('从一个可复现的小任务开始学习机器人',[
     '一个小的控制任务，就是很好的起点：发出指令，观察结果，再重复一次。ROS 2 和 Gazebo 的实验让我有机会在增加复杂度之前，先理解这个反馈循环。',
     '下一阶段，我想逐步进入机器人操控与模仿学习。我希望每一步都留下清楚的记录：环境设置、采取的动作、观察到的现象，以及最终结果。目标是建立能够从一个实验带到下一个实验的理解。'
-   ],'当机器人、环境或观测发生变化时，一次成功仿真中的哪些部分仍然可靠？')
+   ],'当机器人、环境或观测发生变化时，一次成功仿真中的哪些部分仍然可靠？'),
+   ('世界模型怎样才值得信任？',[
+    '理解一个现实行动者，需要同时看见它想做什么、能够知道什么，以及受到哪些资源、制度和其他行动者的约束。一个有用的模型，应让证据、假设与推断各自有清楚的位置。',
+    '通过世演Actomund，我希望从具体行动者和真实事件出发，逐步探索历史回放与情景推演。下一步要检验的是：模型能否只依据当时可获得的信息解释事件，并清楚说明什么证据会改变它的结论。'
+   ],'在依赖一个模型推演未来之前，什么样的证据会让我修正它？')
   ],
   'question_label':'一个值得验证的问题', 'contact_kicker':'05 / 联系', 'contact_title':'保持交流',
-  'contact':'期待交流学习系统、AI 原生无线网络，以及人与 AI 如何共同成长。',
+  'contact':'期待交流学习、现实世界建模、制度设计，以及人与 AI 如何共同形成更充分的判断。',
   'contact_pending':'公开联系方式将补充在这里。', 'footer':'保持好奇，持续探索。', 'top':'回到顶部',
   'back':'返回项目列表', 'next_label':'下一个问题', 'back_home':'返回个人主页'
  }
 }
 
 PROJECTS = [
+ {
+  'slug':'actomund', 'en':{
+   'title':'Actomund','status':'Research prototype',
+   'description':'Studying how real-world actors, resources, and institutions shape events and the choices available to people. Actomund organizes evidence, historical cases, and relationship maps as a foundation for progressively testing explanations, exploring scenarios, and developing multi-actor simulations.',
+   'sections':[
+    ('The question','How can we understand what people and organizations choose to do, given their goals, available information, resources, and institutional constraints? Actomund begins with concrete decisions and asks how one actor’s actions change the options available to others.'),
+    ('What you can explore today',[
+     'A bilingual project website describing the research questions, roadmap, and current stage.',
+     'A research index covering 100 actors, 100 domains, 10 asset classes, and candidate data sources.',
+     'A relationship-map demonstration with a global overview and views centered on selected actors.'
+    ]),
+    ('How I want to develop it','The next step is to work through specific actors and historical cases, keeping sources, assumptions, and inferences traceable. Historical replay, scenario evaluation, and multi-actor simulation remain development goals; the current maps organize research and do not establish validated forecasts.'),
+    ('Why it matters','I want to connect the study of large systems to decisions ordinary people face: how to learn, work, plan, and respond to change. The aim is to help people examine evidence, compare possibilities, and retain their own judgment.')
+   ],
+   'question':'Can a model explain a real decision using only information available at the time, and identify what evidence would change its explanation?'
+  },
+  'zh':{
+   'title':'世演Actomund','status':'研究原型',
+   'description':'研究现实中的行动者、资源与制度如何共同塑造事件，以及这些变化如何影响普通人的选择。以证据、历史案例和关系图组织研究，逐步检验解释、探索情景，并发展多行动者仿真。',
+   'sections':[
+    ('从真实决策出发','在特定目标、信息、资源和制度约束下，个人与组织会作出什么选择？世演Actomund 从具体决策出发，研究一个行动者的行为如何改变其他行动者的选择空间。'),
+    ('现在可以看到什么',[
+     '介绍研究问题、路线图与当前阶段的中英文项目网站。',
+     '涵盖 100 位行动者、100 个领域、10 类财产与候选数据来源的研究索引。',
+     '包含全局概览与部分行动者视角的关系图演示。'
+    ]),
+    ('希望如何推进','下一步从具体行动者和历史案例入手，让资料来源、假设与推断可以追溯。历史回放、情景评估与多行动者仿真仍是后续开发目标；当前关系图用于组织研究，预测能力有待验证。'),
+    ('与个人选择的关系','我希望把对宏观系统的研究，连接到普通人真实面对的学习、工作、规划与应对变化等问题，帮助人审视证据、比较可能性，并保留自己的判断。')
+   ],
+   'question':'一个模型能否只依据当时可获得的信息解释真实决策，并指出什么证据会改变这个解释？'
+  }
+ },
  {
   'slug':'aethervale', 'en':{
    'title':'Aethervale Academy','status':'Ongoing exploration',
@@ -251,7 +298,7 @@ def write_home(lang):
     prefix='' if lang=='en' else '../'
     alternate='zh/index.html' if lang=='en' else '../index.html'
     out=DIST/'index.html' if lang=='en' else DIST/'zh'/'index.html'
-    description='Jun He — exploring intelligence, learning systems, AI-native radio networks, robotics, and OpenPension.' if lang=='en' else '何骏的个人主页：探索智能、学习系统、AI 原生无线网络、机器人与 OpenPension。'
+    description='Jun He — exploring intelligence, learning, world modeling, and institutional design through Actomund, Aethervale Academy, OpenPension, AI-native radio networks, and robotics.' if lang=='en' else '何骏的个人主页：通过世演Actomund、Aethervale Academy、OpenPension、AI 原生无线网络与机器人，探索智能、学习、现实世界建模与制度设计。'
     h=head(lang, 'Jun He — Into the Unknown' if lang=='en' else '何骏 — 探索未知',prefix,alternate,description)+header(lang,'',alternate)
     h+=f'''<main class="wrap" id="main">
 <section class="hero" aria-labelledby="opening"><p class="eyebrow">{c['hero_label']}</p>
@@ -270,7 +317,9 @@ def write_home(lang):
         extra=f'<a href="{ACADEMY}" target="_blank" rel="noopener noreferrer">{c["visit_academy"]} ↗</a><span class="access-note">{c["access"]}</span>' if p['slug']=='aethervale' else ''
         if p['slug']=='openpension':
             extra=f'<a href="{OPENPENSION}" target="_blank" rel="noopener noreferrer">{c["visit_openpension"]} ↗</a><span class="access-note">{c["openpension_access"]}</span>'
-        h+=f'''<article class="project"><div class="project-top"><h3><a class="project-title" href="{url}">{d['title']}</a></h3><span class="project-status">{d['status']}</span></div><p>{d['description']}</p><div class="project-bottom"><a href="{url}">{c['read_project']} <span aria-hidden="true">↗</span></a>{extra}</div></article>'''
+        elif p['slug']=='actomund':
+            extra=f'<a href="{ACTOMUND}" target="_blank" rel="noopener noreferrer">{c["visit_actomund"]} ↗</a>'
+        h+=f'''<article class="project" id="project-{p['slug']}"><div class="project-top"><h3><a class="project-title" href="{url}">{d['title']}</a></h3><span class="project-status">{d['status']}</span></div><p>{d['description']}</p><div class="project-bottom"><a href="{url}">{c['read_project']} <span aria-hidden="true">↗</span></a>{extra}</div></article>'''
     h+='</div></div></section>'
     h+=section_start('writing',c['writing_kicker'],c['writing_title'])+f'<p class="notes-intro">{c["writing_intro"]}</p>'
     for i,(title,paragraphs,question) in enumerate(c['notes'],1):
@@ -295,6 +344,8 @@ def write_project(lang,project):
         h+=f'<a class="text-link" href="{ACADEMY}" target="_blank" rel="noopener noreferrer">{c["visit_academy"]} ↗</a><span class="access-note">{c["access"]}</span>'
     elif slug=='openpension':
         h+=f'<a class="text-link" href="{OPENPENSION}" target="_blank" rel="noopener noreferrer">{c["visit_openpension"]} ↗</a><span class="access-note">{c["openpension_access"]}</span>'
+    elif slug=='actomund':
+        h+=f'<a class="text-link" href="{ACTOMUND}" target="_blank" rel="noopener noreferrer">{c["visit_actomund"]} ↗</a>'
     h+=f'<a class="text-link" href="../index.html#projects">{c["back_home"]} <span aria-hidden="true">↗</span></a></div></article></main>'+footer(lang)
     out.parent.mkdir(parents=True,exist_ok=True);out.write_text(h,encoding='utf-8')
 
