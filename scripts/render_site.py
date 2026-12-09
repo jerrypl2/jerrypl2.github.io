@@ -3,7 +3,7 @@ from html import escape as esc
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT
-ACADEMY = 'https://personal-university-first-light.hejun-alvin.chatgpt.site'
+ACADEMY = 'https://aethervale-academy-visit.hejun-alvin.workers.dev/'
 OPENPENSION = 'https://openpensionlab.org/'
 ACTOMUND = 'https://actomund.com/'
 
@@ -28,7 +28,7 @@ CONTENT = {
    ('Embodied intelligence','How perception, action, and feedback come together when an intelligent system interacts with the physical world.')
   ],
   'projects_kicker':'03 / PROJECTS', 'projects_title':'Ideas in practice', 'project_note':'Work in progress, with room to learn.',
-  'read_project':'About this project', 'visit_academy':'Open academy', 'access':'Invitation access',
+  'read_project':'About this project', 'visit_academy':'Visit the Academy', 'access':'Account registration available · courses require access',
   'visit_openpension':'Open test demo', 'openpension_access':'Test assets · invitation access',
   'visit_actomund':'Explore Actomund',
   'writing_kicker':'04 / WRITING', 'writing_title':'Working notes', 'writing_intro':'Questions behind the projects. Open a note to explore the thinking.',
@@ -75,7 +75,7 @@ CONTENT = {
    ('具身智能','智能系统与物理世界交互时，感知、行动和反馈如何共同发挥作用。')
   ],
   'projects_kicker':'03 / 项目', 'projects_title':'把想法付诸实践', 'project_note':'持续探索，也为新的理解留出空间。',
-  'read_project':'了解这个项目', 'visit_academy':'打开学院', 'access':'需获得访问授权',
+  'read_project':'了解这个项目', 'visit_academy':'打开学院官网', 'access':'可注册账号 · 课程需授权',
   'visit_openpension':'打开测试演示', 'openpension_access':'仅测试资产 · 需获得访问授权',
   'visit_actomund':'访问世演Actomund',
   'writing_kicker':'04 / 笔记', 'writing_title':'探索中的笔记', 'writing_intro':'从项目背后的问题出发。展开笔记，看看这些探索如何相互连接。',
@@ -148,7 +148,7 @@ PROJECTS = [
      'Evaluation that makes progress visible and helps identify what to work on next.',
      'An AI companion that can revise its understanding of a learner over time, while the learner also develops an understanding of the AI.'
     ]),
-    ('Where it stands','A working demo exists and continues to evolve. It is an exploration of learning experiences and system design. Access to the current academy is invitation-based.')
+    ('Where it stands','A working demo exists and continues to evolve. It is an exploration of learning experiences and system design. You can browse the Academy and register an account without a ChatGPT account. Course access still requires authorization.')
    ],
    'question':'How can a learning system help people become more capable and more independent as their relationship with AI deepens?'
   },
@@ -162,7 +162,7 @@ PROJECTS = [
      '让评估帮助学习者看清进步，并找到下一步值得投入的方向。',
      '让 AI 伙伴持续修正对学习者的理解，同时让学习者逐渐形成对 AI 的认识。'
     ]),
-    ('目前的状态','项目已有可以体验的 Demo，并在持续演进中。我正在探索学习体验与系统设计。当前学院的访问需要授权。')
+    ('目前的状态','项目已有可以体验的 Demo，并在持续演进中。我正在探索学习体验与系统设计。访客无需 ChatGPT 账号即可浏览学院官网并注册；进入课程仍需授权。')
    ],
    'question':'随着人与 AI 的关系不断深入，学习系统如何帮助人获得更强的能力与更独立的判断？'
   }
