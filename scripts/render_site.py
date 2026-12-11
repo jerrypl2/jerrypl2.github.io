@@ -6,31 +6,33 @@ DIST = ROOT
 ACADEMY = 'https://aethervale-academy-visit.hejun-alvin.workers.dev/'
 OPENPENSION = 'https://openpensionlab.org/'
 ACTOMUND = 'https://actomund.com/'
+TOGETHER = 'https://connection4meaning.hejun-alvin.workers.dev/'
 
 CONTENT = {
  'en': {
   'lang':'en', 'name':'Jun He', 'opening':'Explore the <em>unknown</em> that was once beyond our reach.', 'caption':'A personal notebook', 'nav':['About','Interests','Projects','Writing','Contact'],
   'skip':'Skip to content', 'hero_label':'Notes on intelligence, learning & the world',
-  'subtitle':'Exploring how we learn, how the world works, and what we can build together.', 'explore':'Explore the projects',
+  'subtitle':'Exploring how we learn, how the world works, and how we can connect meaningfully with one another.', 'explore':'Explore the projects',
   'about_kicker':'01 / ABOUT', 'about_title':'A little about me',
   'about':[
    'My background is in wireless communications and product management. I explore how intelligent systems learn, work with people, and help us understand complex real-world systems.',
-   'My projects connect personal learning through Aethervale Academy, pension rules through OpenPension, and the study of real-world actors through Actomund, alongside AI-native radio networks and robotics. Across these directions, I want to make assumptions explicit, test ideas against evidence, and build tools that support more informed, independent choices.'
+   'My projects connect personal learning through Aethervale Academy, pension rules through OpenPension, and the study of real-world actors through Actomund, alongside Together (Connection4meaning), an exploration of real-world connection, and work on AI-native radio networks and robotics. Across these directions, I want to make assumptions explicit, test ideas against evidence, and build tools that support more informed, independent choices.'
   ],
-  'trail':['Intelligent systems','World modeling','Learning by building'],
+  'trail':['Intelligent systems','World modeling','Learning by building','Human connection'],
   'interests_kicker':'02 / INTERESTS', 'interests_title':'Questions that<br>keep me curious',
   'interests':[
    ('Human–AI co-development','How people and AI systems can understand one another, adapt together, and learn through sustained interaction.'),
    ('Learning from experience','How intelligent systems can turn experience into knowledge, better decisions, and new capabilities.'),
    ('Modeling the real world','How actors, resources, and institutions shape events, and how evidence can help us test explanations and explore possible outcomes.'),
    ('Rules and long-term cooperation','How rules shape individual choices, risk sharing, and cooperation over time—and how those rules can be made understandable and verifiable.'),
+   ('Real human connection','How shared activities, reciprocal help, and repeated in-person participation can create belonging and a sense that our presence matters.'),
    ('AI-native radio networks','How learning-based methods can improve radio resource management while remaining measurable, reliable, and practical.'),
    ('Embodied intelligence','How perception, action, and feedback come together when an intelligent system interacts with the physical world.')
   ],
   'projects_kicker':'03 / PROJECTS', 'projects_title':'Ideas in practice', 'project_note':'Work in progress, with room to learn.',
   'read_project':'About this project', 'visit_academy':'Visit the Academy', 'access':'Account registration available · courses require access',
   'visit_openpension':'Open test demo', 'openpension_access':'Test assets · invitation access',
-  'visit_actomund':'Explore Actomund',
+  'visit_actomund':'Explore Actomund', 'visit_together':'Visit Together',
   'writing_kicker':'04 / WRITING', 'writing_title':'Working notes', 'writing_intro':'Questions behind the projects. Open a note to explore the thinking.',
   'notes':[
    ('What should an AI learning companion learn about us?',[
@@ -51,33 +53,34 @@ CONTENT = {
    ],'What evidence would make me revise a model before relying on it to explore what might happen next?')
   ],
   'question_label':'A question to test', 'contact_kicker':'05 / CONTACT', 'contact_title':'Keep in touch',
-  'contact':'I’m interested in conversations about learning, world modeling, institutional design, and how people and AI can make better-informed choices together.',
+  'contact':'I’m interested in conversations about learning, world modeling, institutional design, human connection, and how people and AI can make better-informed choices together.',
   'contact_pending':'Public contact details will be added here.', 'footer':'Stay curious. Keep building.', 'top':'Back to top',
   'back':'Back to projects', 'next_label':'The next question', 'back_home':'Return to the homepage'
  },
  'zh': {
   'lang':'zh-CN', 'name':'何骏', 'opening':'探索过去无法触及的<em>未知</em>', 'caption':'一份持续生长的个人笔记', 'nav':['关于','兴趣','项目','笔记','联系'],
   'skip':'跳到正文', 'hero_label':'关于智能、学习与现实世界的笔记',
-  'subtitle':'探索我们如何学习、世界如何运行，以及我们能够共同创造的可能。', 'explore':'看看正在做的项目',
+  'subtitle':'探索我们如何学习、世界如何运行，以及我们如何与他人建立真实连接。', 'explore':'看看正在做的项目',
   'about_kicker':'01 / 关于', 'about_title':'关于我',
   'about':[
    '我的背景是无线通信与产品管理。我关注智能系统如何学习、如何与人协作，以及如何帮助我们理解现实世界中的复杂系统。',
-   '我通过 Aethervale Academy 探索个人学习，通过 OpenPension 研究养老金规则，通过世演Actomund 研究现实行动者，同时推进 AI 原生无线网络与机器人实验。这些方向共同关注：明确假设、用证据检验想法，并构建帮助人形成更充分、更独立判断的工具。'
+   '我通过 Aethervale Academy 探索个人学习，通过 OpenPension 研究养老金规则，通过世演Actomund 研究现实行动者，同时通过「一起」探索现实中的人际连接，并推进 AI 原生无线网络与机器人实验。这些方向共同关注：明确假设、用证据检验想法，并构建帮助人形成更充分、更独立判断的工具。'
   ],
-  'trail':['智能系统','现实世界建模','在构建中学习'],
+  'trail':['智能系统','现实世界建模','在构建中学习','真实连接'],
   'interests_kicker':'02 / 兴趣', 'interests_title':'让我保持好奇的问题',
   'interests':[
    ('人与 AI 的共同发展','人与 AI 如何理解彼此、共同适应，并通过持续交互不断学习。'),
    ('从经验中学习','智能系统如何将经验转化为知识、更好的决策和新的能力。'),
    ('现实世界建模','行动者、资源与制度如何共同塑造事件，以及如何用证据检验解释、探索不同条件下的可能结果。'),
    ('制度与长期协作','规则如何影响个人选择、风险分担与长期合作，以及如何让这些规则可理解、可验证。'),
+   ('真实连接与社会参与','如何通过共同活动、互相帮助与持续的线下交往，形成归属感，并让人感受到自己的存在能够带来不同。'),
    ('AI 原生无线网络','如何用学习方法改进无线资源管理，并使效果可测量、系统可靠、方案可落地。'),
    ('具身智能','智能系统与物理世界交互时，感知、行动和反馈如何共同发挥作用。')
   ],
   'projects_kicker':'03 / 项目', 'projects_title':'把想法付诸实践', 'project_note':'持续探索，也为新的理解留出空间。',
   'read_project':'了解这个项目', 'visit_academy':'打开学院官网', 'access':'可注册账号 · 课程需授权',
   'visit_openpension':'打开测试演示', 'openpension_access':'仅测试资产 · 需获得访问授权',
-  'visit_actomund':'访问世演Actomund',
+  'visit_actomund':'访问世演Actomund', 'visit_together':'访问「一起」官网',
   'writing_kicker':'04 / 笔记', 'writing_title':'探索中的笔记', 'writing_intro':'从项目背后的问题出发。展开笔记，看看这些探索如何相互连接。',
   'notes':[
    ('AI 学习伙伴应该了解我们的什么？',[
@@ -98,13 +101,37 @@ CONTENT = {
    ],'在依赖一个模型推演未来之前，什么样的证据会让我修正它？')
   ],
   'question_label':'一个值得验证的问题', 'contact_kicker':'05 / 联系', 'contact_title':'保持交流',
-  'contact':'期待交流学习、现实世界建模、制度设计，以及人与 AI 如何共同形成更充分的判断。',
+  'contact':'期待交流学习、现实世界建模、制度设计、真实的人际连接，以及人与 AI 如何共同形成更充分的判断。',
   'contact_pending':'公开联系方式将补充在这里。', 'footer':'保持好奇，持续探索。', 'top':'回到顶部',
   'back':'返回项目列表', 'next_label':'下一个问题', 'back_home':'返回个人主页'
  }
 }
 
 PROJECTS = [
+ {
+  'slug':'connection4meaning', 'en':{
+   'title':'Together · Connection4meaning','status':'Early product prototype',
+   'description':'Exploring how small, accessible offline gatherings can help people form real connections and experience being needed. The project starts with a simple question: how can technology support meaningful participation without replacing human relationships?',
+   'sections':[
+    ('The question','If AI can increasingly handle intellectual and practical tasks, what still makes us feel that our presence matters to other people? Together explores an everyday response: meaningful participation with others in the physical world.'),
+    ('What the project seeks to build','The project considers low-barrier shared activities—such as sports, music, celebrations, and local gatherings—where people can meet, participate, contribute, and return. The goal is not to maximize online engagement but to enable real experiences that participants value.'),
+    ('Current stage and what remains unproven','Together is an early website and product prototype. A public project site is available, but the existence of a site does not establish that it already delivers recurring offline events or measurable social impact. The important next steps are user testing, trustworthy event experiences, safety considerations, and evaluating whether connections endure.'),
+    ('How to judge its value','Measures should go beyond sign-ups and clicks. Useful evidence could include participation, repeat attendance, mutually chosen follow-up, accessibility, and whether participants report feeling welcome and able to make a difference.')
+   ],
+   'question':'Can a small, real-world gathering create a lasting sense of belonging and contribution without making connection feel like a quantified transaction?'
+  },
+  'zh':{
+   'title':'一起 · Connection4meaning','status':'早期产品原型',
+   'description':'探索如何以低门槛的线下共同活动促进真实的人际连接，让参与者感受到被需要、能为他人带来改变。重点不是增加线上消息，而是让真实世界中有意义的相遇更容易发生。',
+   'sections':[
+    ('从一个问题开始','当 AI 可以承担越来越多的智力和实际任务时，人为什么仍然愿意每天起床、参与生活？「一起」尝试从现实中的人与人连接出发，探索这一问题，而不是预设技术已经给出答案。'),
+    ('希望实现什么','通过运动、音乐、庆祝和社区聚会等低门槛活动，让普通人更容易认识彼此、共同参与、相互帮助，并有机会持续交往。平台应帮助人们在线下见面，而不是仅增加线上消息与停留时长。'),
+    ('当前阶段与尚待验证的部分','项目目前处于早期网站与产品原型阶段，已提供公开网站入口；但上线网站不等于已验证线下活动组织能力或长期社会效果。后续需要真实用户测试、可靠的活动体验、安全与隐私设计，以及对持续连接的观察。'),
+    ('如何评价它的价值','不应只看注册、匹配或点击数量。更重要的是参与体验、重复到场、双方自愿的后续联系、不同人群的可及性，以及参与者是否真正感到被接纳、能为他人带来不同。')
+   ],
+   'question':'一次小规模的线下共同活动，能否帮助人建立持续的归属感与贡献感，而不把人与人的关系变成指标？'
+  }
+ },
  {
   'slug':'actomund', 'en':{
    'title':'Actomund','status':'Research prototype',
@@ -298,7 +325,7 @@ def write_home(lang):
     prefix='' if lang=='en' else '../'
     alternate='zh/index.html' if lang=='en' else '../index.html'
     out=DIST/'index.html' if lang=='en' else DIST/'zh'/'index.html'
-    description='Jun He — exploring intelligence, learning, world modeling, and institutional design through Actomund, Aethervale Academy, OpenPension, AI-native radio networks, and robotics.' if lang=='en' else '何骏的个人主页：通过世演Actomund、Aethervale Academy、OpenPension、AI 原生无线网络与机器人，探索智能、学习、现实世界建模与制度设计。'
+    description='Jun He — exploring intelligence, learning, world modeling, human connection, and institutional design through Actomund, Aethervale Academy, OpenPension, AI-native radio networks, and robotics.' if lang=='en' else '何骏的个人主页：通过世演Actomund、Aethervale Academy、OpenPension、AI 原生无线网络与机器人，探索智能、学习、现实世界建模、制度设计与真实连接。'
     h=head(lang, 'Jun He — Into the Unknown' if lang=='en' else '何骏 — 探索未知',prefix,alternate,description)+header(lang,'',alternate)
     h+=f'''<main class="wrap" id="main">
 <section class="hero" aria-labelledby="opening"><p class="eyebrow">{c['hero_label']}</p>
@@ -319,6 +346,8 @@ def write_home(lang):
             extra=f'<a href="{OPENPENSION}" target="_blank" rel="noopener noreferrer">{c["visit_openpension"]} ↗</a><span class="access-note">{c["openpension_access"]}</span>'
         elif p['slug']=='actomund':
             extra=f'<a href="{ACTOMUND}" target="_blank" rel="noopener noreferrer">{c["visit_actomund"]} ↗</a>'
+        elif p['slug']=='connection4meaning':
+            extra=f'<a href="{TOGETHER}" target="_blank" rel="noopener noreferrer">{c["visit_together"]} ↗</a>'
         h+=f'''<article class="project" id="project-{p['slug']}"><div class="project-top"><h3><a class="project-title" href="{url}">{d['title']}</a></h3><span class="project-status">{d['status']}</span></div><p>{d['description']}</p><div class="project-bottom"><a href="{url}">{c['read_project']} <span aria-hidden="true">↗</span></a>{extra}</div></article>'''
     h+='</div></div></section>'
     h+=section_start('writing',c['writing_kicker'],c['writing_title'])+f'<p class="notes-intro">{c["writing_intro"]}</p>'
@@ -346,6 +375,8 @@ def write_project(lang,project):
         h+=f'<a class="text-link" href="{OPENPENSION}" target="_blank" rel="noopener noreferrer">{c["visit_openpension"]} ↗</a><span class="access-note">{c["openpension_access"]}</span>'
     elif slug=='actomund':
         h+=f'<a class="text-link" href="{ACTOMUND}" target="_blank" rel="noopener noreferrer">{c["visit_actomund"]} ↗</a>'
+    elif slug=='connection4meaning':
+        h+=f'<a class="text-link" href="{TOGETHER}" target="_blank" rel="noopener noreferrer">{c["visit_together"]} ↗</a>'
     h+=f'<a class="text-link" href="../index.html#projects">{c["back_home"]} <span aria-hidden="true">↗</span></a></div></article></main>'+footer(lang)
     out.parent.mkdir(parents=True,exist_ok=True);out.write_text(h,encoding='utf-8')
 
